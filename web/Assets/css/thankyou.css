@@ -1,0 +1,15 @@
+ body {
+    background: #e9f7ef;
+}
+.thankyou-box {
+    max-width: 600px;
+    margin: 100px auto;
+    background: #fff;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.thankyou-box h3 {
+    color: #28a745;
+}

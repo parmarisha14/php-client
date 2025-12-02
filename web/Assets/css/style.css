@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar-custom {
+    background-color: #23739c;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand img {
+    height: 65px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    font-weight: 700;
+    margin: 0 12px;
+    color: #F1F1F1 !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #d0f5fb !important;
+}
+
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #d0f5fb;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+
+.icon-btn {
+    border: none;
+    background-color: #23739c !important;
+    font-size: 22px;
+    margin-right: 15px;
+    position: relative;
+    color: #F1F1F1;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: #d0f5fb !important;
+    transform: translateY(-2px);
+}
+
+.icon-btn .badge {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 11px;
+    background-color: #d0f5fb;
+    color: #539cb5;
+    padding: 3px 6px;
+    border-radius: 50%;
+}
+
+
+.btn-login {
+    font-weight: 500;
+    border-radius: 30px;
+    padding: 6px 18px;
+    transition: all 0.3s ease;
+    background-color: #d0f5fb !important;
+    color: #539cb5 !important;
+}
+
+.btn-login:hover {
+    background-color: #539cb5 !important;
+    color: #fff !important;
+    box-shadow: 0 4px 12px #5294bc;
+    transform: translateY(-2px);
+}
+
+.counter-section {
+    background: url('..//images/water-image.png') center/cover no-repeat;
+    position: relative;
+}
+
+.counter-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.counter-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.counter-section i {
+    color: #539cb5;
+}
+
+.hero-section {
+    background: url('../images/banner-bg.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 70vh;
+}
+
+.hero-section .overlay {
+    background: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.custom-badge {
+    background: #5294bc;
+}
+
+.custom-btn {
+    background-color: #5294bc !important;
+    color: #fff;
+}
+
+.custom-btn:hover {
+    background-color: #40799a !important;
+}
+
+.water-can {
+    margin-top: 250px;
+    max-height: 350px;
+}
+
+.icon-blue {
+    color: #5294bc;
+}
+
+
+.experience-label {
+    background-color: #5294bc;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+.counter-section {
+    position: relative;
+    background-image: url('../images/water-image.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    overflow: hidden;
+}
+
+.footer-section {
+    background-color: #23739c;
+    /* Your theme color */
+    padding: 60px 0 20px 0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer-section h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #f1f1f1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #d0f5fb;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-section .form-control {
+    border-radius: 30px;
+    border: none;
+    padding: 10px 15px;
+}
+
+.footer-section .btn {
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-weight: 500;
+    background-color: #d0f5fb;
+    color: #23739c;
+    transition: all 0.3s ease;
+}
+
+.footer-section .btn:hover {
+    background-color: #8cbcd2;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.footer-section hr {
+    border-color: rgba(255, 255, 255, 0.3);
+    margin: 30px 0;
+}
+
+.footer-section .text-center p {
+    margin: 0;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+.footer-section .bi {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-section .bi:hover {
+    color: #d0f5fb;
+    transform: scale(1.2);
+}
