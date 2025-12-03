@@ -11,14 +11,14 @@
        $confirm  = $_POST['confirmPassword'];
    
        if ($password !== $confirm) {
-           $msg = "❌ Passwords do not match!";
+           $msg = "Passwords do not match!";
        } else {
            
            $sql = "insert into ec_register (fullName, mobile, email, password) 
                    VALUES ('$fullName', '$mobile', '$email', '$password')";
    
            if ($conn->query($sql) === TRUE) {
-               $msg = "✅ Registered successfully! You can now login.";
+               $msg = "Registered successfully! You can now login.";
                
            } 
             header("Location: login.php");
@@ -29,9 +29,9 @@
    $conn->close();
    ?>
 <!doctype html>
-<html lang="en">
+<html>
    <head>
-      <title>Register | Water Supply</title>
+      <title>Register</title>
       <meta charset="utf-8"/>
       <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
       <link rel="stylesheet" href="../Assets/css/bootstrap.min.css">

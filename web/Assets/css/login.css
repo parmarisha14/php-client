@@ -1,24 +1,24 @@
 body {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  min-height: 100vh;
   background-color: #f4f7fb;
 }
 
 main {
+  flex: 1;
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: center;
-  padding-top: 80px;
-  padding-bottom: 40px;
+  padding: 40px 0;
 }
 
 .login-container {
   background: #fff;
   border-radius: 20px;
   box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
-  width: 60%;
-
+  width: 65%;
+  overflow: hidden;
 }
 
 .login-form {
@@ -35,6 +35,7 @@ main {
   color: white !important;
   border: none;
   transition: 0.3s;
+  border-radius: 12px;
 }
 
 .btn-custom:hover {
@@ -42,24 +43,29 @@ main {
 }
 
 .login-image {
-  position: relative;
-  height: 100%;
+  background: #e8f4ff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-.login-text {
-  position: relative;
-  text-align: center;
-  padding: 32px;
-  top: 50%;
-  transform: translateY(-50%);
+.login-image img {
+  width: 90%;
+  max-width: 350px;
+  height: auto;
 }
 
-.login-text h2 {
+.login-image h2 {
   font-weight: 700;
+  margin-bottom: 10px;
 
 }
 
-.login-text p {
-  font-size: 16px;
+.login-image p {
   opacity: 0.9;
+  margin-bottom: 20px;
 }
+
+

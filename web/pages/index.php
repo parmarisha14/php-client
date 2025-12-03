@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html>
    <head>
       <title>Water Supply</title>
       <meta charset="utf-8"/>
@@ -12,8 +12,6 @@
       <header>
          <?php include("../includes/header.php"); ?>
       </header>
-      
-     
       <section class="hero-section position-relative text-white">
          <div class="overlay"></div>
          <div class="container h-100 d-flex flex-column justify-content-center position-relative">
@@ -30,7 +28,6 @@
             </div>
          </div>
       </section>
-      
       <section class="py-5 bg-white">
          <div class="container text-center">
             <h2 class="fw-bold mb-4">What’s Our Story</h2>
@@ -67,7 +64,6 @@
             </div>
          </div>
       </section>
-      
       <section class="py-5">
          <div class="container">
             <div class="row align-items-center">
@@ -88,74 +84,69 @@
             </div>
          </div>
       </section>
-      
-<section class="py-5 bg-light text-center">
-  <div class="container">
-    <h2 class="fw-bold mb-4" style="color:#23739c;">Naturally Alkaline Mineral Composition</h2>
-    <p class="text-muted mb-5">Naturally enriched with essential alkaline minerals and pH 8</p>
-
-    <div class="row g-4">
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">7.8–8.5 pH Alkalinity</h5>
-          <p><strong>Recommended value:</strong> 6.5–8.5</p>
-          <p>Helps boost immunity, reduces inflammation, and prevents chronic diseases.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">10–15 mg Magnesium</h5>
-          <p>Supports healthy bones, brain, and heart functions. Helps control immune response.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">18–23 mg Calcium</h5>
-          <p>Fortifies bones and teeth. Prevents deficiencies that cause arthritis and osteoporosis.</p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">10–14 mg Silica</h5>
-          <p>Improves skin, hair, and nail strength while maintaining collagen formation.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">40–60 mg Sodium</h5>
-          <p>Improves nerve function, muscle control, and maintains body fluid balance.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">&lt;0.2 mg Fluoride</h5>
-          <p>Prevents harmful bacteria growth and rebuilds enamel for strong, healthy teeth.</p>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">225–250 mg Bicarbonates</h5>
-          <p>Maintains acid–base balance in the body for optimal mineral absorption.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">2–3 mg Potassium</h5>
-          <p>Prevents cramps, improves muscle function, and helps reduce blood pressure.</p>
-        </div>
-      </div>
-      <div class="col-md-4">
-        <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
-          <h5 style="color:#23739c;">280–350 Total Dissolved Solids</h5>
-          <p>Improves taste and ensures the best mineral balance as per WHO standards.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
+      <section class="py-5 bg-light text-center">
+         <div class="container">
+            <h2 class="fw-bold mb-4" style="color:#23739c;">Naturally Alkaline Mineral Composition</h2>
+            <p class="text-muted mb-5">Naturally enriched with essential alkaline minerals and pH 8</p>
+            <div class="row g-4">
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">7.8–8.5 pH Alkalinity</h5>
+                     <p><strong>Recommended value:</strong> 6.5–8.5</p>
+                     <p>Helps boost immunity, reduces inflammation, and prevents chronic diseases.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">10–15 mg Magnesium</h5>
+                     <p>Supports healthy bones, brain, and heart functions. Helps control immune response.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">18–23 mg Calcium</h5>
+                     <p>Fortifies bones and teeth. Prevents deficiencies that cause arthritis and osteoporosis.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">10–14 mg Silica</h5>
+                     <p>Improves skin, hair, and nail strength while maintaining collagen formation.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">40–60 mg Sodium</h5>
+                     <p>Improves nerve function, muscle control, and maintains body fluid balance.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">&lt;0.2 mg Fluoride</h5>
+                     <p>Prevents harmful bacteria growth and rebuilds enamel for strong, healthy teeth.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">225–250 mg Bicarbonates</h5>
+                     <p>Maintains acid–base balance in the body for optimal mineral absorption.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">2–3 mg Potassium</h5>
+                     <p>Prevents cramps, improves muscle function, and helps reduce blood pressure.</p>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="p-4 bg-white shadow rounded border-top border-3" style="border-color:#5294bc;">
+                     <h5 style="color:#23739c;">280–350 Total Dissolved Solids</h5>
+                     <p>Improves taste and ensures the best mineral balance as per WHO standards.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
       <section class="py-5 text-white counter-section">
          <div class="container text-center">
             <div class="row g-4">

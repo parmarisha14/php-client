@@ -18,7 +18,7 @@ if (!$product_result || mysqli_num_rows($product_result) == 0) {
 $product = mysqli_fetch_assoc($product_result);
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

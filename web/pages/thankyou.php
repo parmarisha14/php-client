@@ -25,9 +25,9 @@ if ($order['status'] != 'Confirmed') {
 </head>
 <body>
   <div class="thankyou-box">
-    <h3>🎉 Thank You!</h3>
+    <h3>Thank You!</h3>
     <p>Your order <strong>#<?= $order_id; ?></strong> has been confirmed by admin.</p>
-    <p>We’re preparing your delivery 🚚</p>
+    <p>We’re preparing your delivery </p>
     <a href="index.php" class="btn btn-success mt-3">Continue Shopping</a>
   </div>
 </body>

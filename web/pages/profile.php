@@ -18,7 +18,7 @@ $avatar = !empty($user['avatar']) ? "../Assets/uploads/" . $user['avatar'] : "..
 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <title>My Profile </title>

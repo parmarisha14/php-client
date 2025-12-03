@@ -8,7 +8,7 @@ $query = mysqli_query($conn, "select * from orders where order_id = $order_id li
 $order = mysqli_fetch_assoc($query);
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <title>Order Pending</title>

@@ -26,11 +26,11 @@ $product_query = "select * from product $where";
 $product_result = mysqli_query($conn, $product_query);
 ?>
 <!doctype html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products | Water Supply</title>
+  <title>Products</title>
   <link rel="stylesheet" href="../Assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="../Assets/css/product.css">
 </head>
@@ -65,7 +65,7 @@ $product_result = mysqli_query($conn, $product_query);
           </div>
           <div class="product-info">
             <h5><?= $row['pro_name']; ?></h5>
-            <div class="free-delivery">🚚 Free Delivery</div>
+            <div class="free-delivery">Free Delivery</div>
             <div class="product-price">₹<?= number_format($row['selling_price'], 2); ?></div>
           </div>
         </a>
