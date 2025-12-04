@@ -1,9 +1,6 @@
-
 body {
   background: #f5f8fa;
-
 }
-
 
 .section-title {
   font-size: 36px;
@@ -18,7 +15,6 @@ body {
   text-transform: uppercase;
   letter-spacing: 1px;
 }
-
 
 .about-section {
   padding: 60px 0;
@@ -35,7 +31,6 @@ body {
   line-height: 1.7;
 }
 
-/* Feature Box */
 .about-box {
   background-color: #fff;
   padding: 20px;
@@ -49,7 +44,6 @@ body {
   margin-right: 8px;
 }
 
-/* Highlight Box */
 .highlight-box {
   background-color: #f0f9ff;
   border-left: 4px solid #0d6efd;
@@ -60,7 +54,6 @@ body {
   color: #004f7c;
 }
 
-/* Features List */
 .features-list {
   list-style: none;
   padding: 0;
@@ -80,55 +73,22 @@ body {
   font-size: 20px;
 }
 
-/* Story Section */
 .story-section {
-  background: url('../Assets/images/story-bg.jpg') no-repeat center/cover;
-  position: relative;
-  padding: 100px 20px;
-  color: #fff;
+  padding: 60px 0;
 }
 
-.story-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.55);
-}
 
-.story-content {
-  position: relative;
-  z-index: 2;
-  max-width: 800px;
-  margin: auto;
-}
 
-.story-content h2 {
-  font-size: 42px;
-  font-weight: 700;
-  margin-bottom: 25px;
-  color: #ffffff;
-}
-
-.story-content p {
+.story-para {
   font-size: 18px;
   line-height: 1.8;
-  margin-bottom: 20px;
-  color: #f1f1f1;
-}
-
-/* Mission & Vision */
-.mission-vision .card {
-  border: none;
-  border-radius: 10px;
-  transition: 0.3s ease;
-}
-
-.mission-vision .card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
-}
-
-.icon {
-  font-size: 45px;
-  color: #0d6efd;
+  color: #000;
   margin-bottom: 15px;
+}
+
+.story-img {
+    width: 350px;       /* Chhota karne ke liye width */
+   height: auto;       /* Image proportion maintain rahe */
+   border-radius: 15px;
+   object-fit: cover;
 }

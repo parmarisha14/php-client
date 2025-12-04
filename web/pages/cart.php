@@ -92,7 +92,7 @@
          <div class="text-end pe-2">
             <h4>Total: ₹<span id="grandTotal"><?= number_format($grand_total, 2); ?></span></h4>
             <a href="view-product.php" class="float-start">Add item</a>
-            <a href="checkout.php" class="btn btn-success mt-2"> Place Order</a>
+            <a href="checkout.php" class="btn btn-success mt-2"> Add To Cart</a>
          </div>
          <?php else: ?>
          <div class="text-center fs-5 mt-5">Your cart is empty </div>
